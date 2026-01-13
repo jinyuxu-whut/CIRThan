@@ -5,7 +5,7 @@ A Sketch+Text Composed Image Retrieval Dataset for Thangka
 
 ## Motivation
 
-## Dataset overview
+## Overview
 <p align="center">
   <img src="dataset_statistics.png" width="600" />
 </p>
@@ -16,7 +16,7 @@ Following standard train–test split, we randomly assign 80\% of the data for t
 
 The three textual levels exhibit progressively increasing semantic granularity and the average lengths of Level1, Level2, and Level3 descriptions are 13.16, 23.10, and 34.13 words, respectively.
 This controlled increase reflects systematic enrichment of semantic content rather than abrupt changes in linguistic structure, enabling principled analysis of retrieval performance under varying degrees of textual specificity.
-## Dataset File Structure
+## File Structure
 ```bash
 dataset
 ├── captions
