@@ -39,3 +39,8 @@ dataset
 ## Download
 We upload the dataset on Google Drive: https://drive.google.com/drive/folders/1M7_l2DiWpwqhlvGpP5EuVEY0eM7-nC3a?usp=sharing.
 Please visit the link and download the dataset.
+
+## Licence
+This project is licensed under the terms of the [LICENSE](LICENSE.md).
+
+## Citation
