@@ -14,6 +14,10 @@ The three textual levels exhibit progressively increasing semantic granularity a
 This controlled increase reflects systematic enrichment of semantic content rather than abrupt changes in linguistic structure, enabling principled analysis of retrieval performance under varying degrees of textual specificity.
 
 ## Download CIRThan Dataset
+Start by cloning the repository:
+```bash
+git clone https://github.com/jinyuxu-whut/CIRThan.git
+```
 ### Annotations
 The annotations are provided in the captions folder. For each split, a JSON file contains the list of the corresponding annotations. Each annotation comprises the following fields:
 * `sketch_id`: the id of the reference image (sketch image);
@@ -35,6 +39,9 @@ The annotations are provided in the captions folder. For each split, a JSON file
     }
 ```
 </details>
+
+### Image_splits
+The `image_split` folder contains the paths to the sketches and Thangka images in the dataset.
 
 ### Images
 The CIRThan images include reference images (sketch) and target images (thangka). 
