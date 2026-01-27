@@ -1,10 +1,6 @@
 # CIRThan
 A Sketch+Text Composed Image Retrieval Dataset for Thangka
 
-## Publication
-
-## Motivation
-
 ## Overview
 <p align="center">
   <img src="dataset_statistics.png" width="600" />
@@ -16,7 +12,36 @@ Following standard train–test split, we randomly assign 80\% of the data for t
 
 The three textual levels exhibit progressively increasing semantic granularity and the average lengths of Level1, Level2, and Level3 descriptions are 13.16, 23.10, and 34.13 words, respectively.
 This controlled increase reflects systematic enrichment of semantic content rather than abrupt changes in linguistic structure, enabling principled analysis of retrieval performance under varying degrees of textual specificity.
-## File Structure
+
+## Download CIRThan Dataset
+### Annotations
+The annotations are provided in the captions folder. For each split, a JSON file contains the list of the corresponding annotations. Each annotation comprises the following fields:
+* `sketch_id`: the id of the reference image (sketch image);
+* `thangka_id`: the id of the target image (thangka image);
+* `level3`: Level 3 caption corresponds to the original detailed description;
+* `level2`: Level 2 caption removes background and decorative details while preserving essential relations based on Level3;
+* `level1`: Level 1 caption provides a concise description focusing on the primary subject and its most distinctive attributes.
+
+<details>
+<summary>Click to see an annotation example</summary>
+
+```json
+    {
+        "level3": "Samantabhadra Bodhisattva, white body, jeweled crown, slightly open eyes, transparent celestial robe, red skirt, adorned with ornaments, right hand on right knee, left hand on ground, right leg raised, left leg extended, golden moon disc faintly behind head.",
+        "level2": "White Samantabhadra Bodhisattva, jeweled crown, transparent robe and red skirt, ornaments, right hand on knee, left hand on ground, right leg raised, left leg flat, golden moon disc behind head.",
+        "level1": "White Samantabhadra, crown, red skirt, right hand on knee, left hand on ground, raised right leg, golden moon behind.",
+        "sketch_id": "sketch62",
+        "thangka_id": "thangka62"
+    }
+```
+</details>
+
+### Images
+The CIRThan images include reference images (sketch) and target images (thangka). 
+You can download the image from the Google Drive: https://drive.google.com/drive/folders/1M7_l2DiWpwqhlvGpP5EuVEY0eM7-nC3a?usp=sharing.
+
+Please visit the link and download the dataset.
+### Dataset file Structure
 ```bash
 dataset
 ├── captions
@@ -36,9 +61,6 @@ dataset
     ├── 2.png
     └── ...
 ```
-## Download
-We upload the dataset on Google Drive: https://drive.google.com/drive/folders/1M7_l2DiWpwqhlvGpP5EuVEY0eM7-nC3a?usp=sharing.
-Please visit the link and download the dataset.
 
 ## Licence
 This project is licensed under the terms of the [LICENSE](LICENSE.md).
