@@ -3,8 +3,18 @@ A Sketch+Text Composed Image Retrieval Dataset for Thangka
 
 ## Overview
 <p align="center">
-  <img src="dataset_statistics.png" width="600" />
+  <img src="dataset.png" width="600" />
 </p>
+| Property                         | Value               |
+|:---------------------------------|--------------------:|
+| # Thangka Images                 | 2,287               |
+| # Sketches                       | 2,287               |
+| # Text Levels                    | 3                   |
+| # Textual Descriptions           | 2,287 × 3           |
+| Train / Test split               | 1,868 / 419         |
+| Avg. image resolution            | 1,700 × 1,200       |
+| Avg. text length (Level 1 / 2 / 3) | 13.16 / 23.10 / 34.13 |
+
 
 The table summarizes the key statistics of the proposed dataset.
 The dataset consists of 2,287 high-quality thangka images, each paired with one human-drawn sketch and a set of three hierarchical textual descriptions.
