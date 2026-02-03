@@ -5,12 +5,14 @@ A Sketch+Text Composed Image Retrieval Dataset for Thangka
 <p align="center">
   <img src="dataset.png" width="600" />
 </p>
-The CIRThan dataset is a dataset for sketch+text image retrieval. It contains 2287 images of Thangka (target image)————a traditional Tibetan painting, 2287 corresponding sketches (reference image), and 2287*3 corresponding text descriptions (text Descriptions).
+The CIRThan dataset is a dataset for sketch+text image retrieval. It contains 2287 triples including Thangka image---a chinese traditional Tibetan painting, corresponding sketch, and corresponding text descriptions.
+
 The text description of CIRThan dataset is divided into three levels: Level 3, Level 2, and Level 1.
 Specifically, Level 3 is the original detailed description, Level 2 removes background and decorative details while preserving essential relations, and Level 1 provides a concise description focusing on the primary subject and its most distinctive attributes.
 
 ## Dataset Statistics
-
+<div align="center">
+  
 | Property                         | Value               |
 |:---------------------------------|--------------------:|
 | # Thangka Images                 | 2,287               |
@@ -21,11 +23,13 @@ Specifically, Level 3 is the original detailed description, Level 2 removes back
 | Avg. image resolution            | 1,700 × 1,200       |
 | Avg. text length (Level 1 / 2 / 3) | 13.16 / 23.10 / 34.13 |
 
+</div>
 The table summarizes the key statistics of the proposed dataset.
 The dataset consists of 2,287 high-quality thangka images, each paired with one human-drawn sketch and a set of three hierarchical textual descriptions.
-Following standard train–test split, we randomly assign 80\% of the data for training, and 10\% for test, comprising 1,868 sketch–text–image triplets for training and 419 triplets for testing.
 
-The three textual levels exhibit progressively increasing semantic granularity and the average lengths of Level1, Level2, and Level3 descriptions are 13.16, 23.10, and 34.13 words, respectively.
+Following standard train–test split, we randomly assign 80% of the data for training, and 10% for test, comprising 1,868 sketch–text–image triplets for training and 419 triplets for testing.
+
+The three textual levels exhibit progressively increasing semantic granularity and the average lengths of Level 1, Level 2, and Level 3 descriptions are 13.16, 23.10, and 34.13 words, respectively.
 This controlled increase reflects systematic enrichment of semantic content rather than abrupt changes in linguistic structure, enabling principled analysis of retrieval performance under varying degrees of textual specificity.
 
 ## Download CIRThan Dataset
@@ -88,3 +92,7 @@ dataset
 This project is licensed under the terms of the [LICENSE](LICENSE.md).
 
 ## Citation
+
+```
+coming soon
+```
