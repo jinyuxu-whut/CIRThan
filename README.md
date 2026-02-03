@@ -5,6 +5,12 @@ A Sketch+Text Composed Image Retrieval Dataset for Thangka
 <p align="center">
   <img src="dataset.png" width="600" />
 </p>
+The CIRThan dataset is a dataset for sketch+text image retrieval. It contains 2287 images of Thangka (target image)————a traditional Tibetan painting, 2287 corresponding sketches (reference image), and 2287*3 corresponding text descriptions (text Descriptions).
+The text description of CIRThan dataset is divided into three levels: Level 3, Level 2, and Level 1.
+Specifically, Level 3 is the original detailed description, Level 2 removes background and decorative details while preserving essential relations, and Level 1 provides a concise description focusing on the primary subject and its most distinctive attributes.
+
+## Dataset Statistics
+
 | Property                         | Value               |
 |:---------------------------------|--------------------:|
 | # Thangka Images                 | 2,287               |
@@ -14,7 +20,6 @@ A Sketch+Text Composed Image Retrieval Dataset for Thangka
 | Train / Test split               | 1,868 / 419         |
 | Avg. image resolution            | 1,700 × 1,200       |
 | Avg. text length (Level 1 / 2 / 3) | 13.16 / 23.10 / 34.13 |
-
 
 The table summarizes the key statistics of the proposed dataset.
 The dataset consists of 2,287 high-quality thangka images, each paired with one human-drawn sketch and a set of three hierarchical textual descriptions.
