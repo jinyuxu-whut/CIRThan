@@ -5,6 +5,7 @@ A Sketch+Text Composed Image Retrieval Dataset for Thangka
 <p align="center">
   <img src="dataset.png" width="600" />
 </p>
+
 **CIRThan** is a sketch+text composed image retrieval (CIR) dataset designed for culturally grounded and knowledge-specific visual domains.
  It focuses on Thangka imagery—a form of traditional Tibetan art characterized by complex compositions, dense symbolic elements, and domain-dependent semantic conventions.
  CIRThan contains 2,287 triplets, each consisting of a Thangka image, a corresponding human-drawn sketch, and three hierarchical textual descriptions.
