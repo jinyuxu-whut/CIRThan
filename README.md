@@ -97,7 +97,10 @@ dataset
 ### Dataloader
 We provide a dedicated data loader (data_loader.py) to facilitate reading the CIRThan dataset, including Thangka images, corresponding sketches, and their associated text descriptions.
 ### Evaluation
-
+Run validate.py to get the results.
+```
+python validate.py
+```
 
 ## Licence
 This project is licensed under the terms of the [LICENSE](LICENSE.md).
