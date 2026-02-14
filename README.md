@@ -93,11 +93,25 @@ dataset
     └── ...
 ```
 
+## Data Loader and Evaluation
+### Dataloader
+We provide a dedicated data loader (data_loader.py) to facilitate reading the CIRThan dataset, including Thangka images, corresponding sketches, and their associated text descriptions.
+### Evaluation
+
+
 ## Licence
 This project is licensed under the terms of the [LICENSE](LICENSE.md).
 
 ## Citation
 
 ```
-coming soon
+@misc{xu2026sketchtextcomposedimageretrieval,
+      title={A Sketch+Text Composed Image Retrieval Dataset for Thangka}, 
+      author={Jinyu Xu and Yi Sun and Jiangling Zhang and Qing Xie and Daomin Ji and Zhifeng Bao and Jiachen Li and Yanchun Ma and Yongjian Liu},
+      year={2026},
+      eprint={2602.08411},
+      archivePrefix={arXiv},
+      primaryClass={cs.IR},
+      url={https://arxiv.org/abs/2602.08411}, 
+}
 ```
