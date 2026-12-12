@@ -42,6 +42,10 @@ Start by cloning the repository:
 ```bash
 git clone https://github.com/jinyuxu-whut/CIRThan.git
 ```
+or download dataset using huggingface:
+```bash
+https://huggingface.co/datasets/suny105/CIRThan
+```
 ### Annotations
 The annotations are provided in the captions folder. For each split, a JSON file contains the list of the corresponding annotations. Each annotation comprises the following fields:
 * `sketch_id`: the id of the reference image (sketch image);
